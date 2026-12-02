@@ -43,6 +43,29 @@ cheaper, faster and does not hallucinate.
 The proof that the advice ends in production. Most repositories are private because they hold client
 work — the live links are what you can check.
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://mazonos.co.il"><img src="assets/mazonos.jpg" alt="mazonOS home page in Hebrew: one kitchen, one system, full control" width="100%"></a>
+      <br><b>mazonOS</b><br><sub>SaaS for professional kitchens and caterers</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/belhassen-raphael99/achrayut-plus"><img src="assets/achrayut-plus.jpg" alt="Achrayut+: every warranty in one place, shown on desktop and phone" width="100%"></a>
+      <br><b>Achrayut+</b><br><sub>Warranty tracker that reads the invoice for you</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/belhassen-raphael99/halo"><img src="assets/halo.jpg" alt="Halo: a Dock for Claude Code sessions, with one icon per session" width="100%"></a>
+      <br><b>Halo</b><br><sub>Native macOS Dock for Claude Code sessions</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://rmnetsec-it.com"><img src="assets/rm-security.jpg" alt="R&amp;M website in its night version: a Hebrew headline over a dark city street" width="100%"></a>
+      <br><b>R&amp;M</b><br><sub>Client website for a security systems installer</sub>
+    </td>
+  </tr>
+</table>
+
 | Project | What it is | Where it runs |
 |---|---|---|
 | **mazonOS** | A multi-tenant SaaS replacing a full ERP for made-to-order food production — recipes, production schedule, stock, orders, deliveries, staff. Hebrew RTL, Next.js + Supabase, strict tenant isolation (`tenant_id` + row-level security in the same migration, enforced by a commit hook). Its first tenant is a working catering business in Israel, using it every day. | [mazonos.co.il](https://mazonos.co.il) · private |
